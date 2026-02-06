@@ -15,5 +15,3 @@ My goal for this holiday is to build my first project and document my learning j
 *   LinkedIn: -
 ---
 *This page is under construction as I learn and grow. Stay tuned!*
-
-主页链接是https://github.com/ShangYue63/ShangYue.github.io
