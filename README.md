@@ -13,5 +13,6 @@ My goal for this holiday is to build my first project and document my learning j
 ## 📫 How to Reach Me
 *   Email: Brayden1993@gmail.com
 *   LinkedIn: -
+
 ---
 *This page is under construction as I learn and grow. Stay tuned!*
