@@ -1,6 +1,7 @@
 # Hello, I'm ShangYue 👋
 
-I'm a Year 1 Computer Science student from Malaysia, currently exploring the world of software development.
+I'm a Year 2 Software Engineering student from Malaysia, currently exploring the world of software development.
+I will upload my project in here also
 
 ## 📚 What I'm Learning
 *   **Programming:** Java
@@ -16,4 +17,4 @@ My goal for this holiday is to build my first project and document my learning j
 ---
 *This page is under construction as I learn and grow. Stay tuned!*
 
-主页链接是https://github.com/ShangYue63/ShangYue.github.io
+
